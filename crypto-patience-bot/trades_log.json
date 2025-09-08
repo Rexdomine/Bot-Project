@@ -1,0 +1,34 @@
+[
+  {
+    "type": "buy",
+    "price": 111015.8,
+    "amount": "0.000100",
+    "timestamp": "2025-09-07 18:24:15",
+    "user": "rexdomine",
+    "order_id": "909890508773"
+  },
+  {
+    "type": "buy",
+    "price": 111061.6,
+    "amount": "0.000100",
+    "timestamp": "2025-09-07 18:48:47",
+    "user": "rexdomine",
+    "order_id": "909898480663"
+  },
+  {
+    "type": "buy",
+    "price": 111024.0,
+    "amount": "0.000100",
+    "timestamp": "2025-09-07 18:50:01",
+    "user": "rexdomine",
+    "order_id": "909898927883"
+  },
+  {
+    "type": "buy",
+    "price": 111017.2,
+    "amount": "0.000027",
+    "timestamp": "2025-09-07 19:08:05",
+    "user": "rexdomine",
+    "order_id": "909904810261"
+  }
+]

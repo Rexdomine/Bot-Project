@@ -1,0 +1,4 @@
+requests
+gate-api
+python-dotenv
+flask
